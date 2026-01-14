@@ -1,0 +1,10 @@
+C:\Users\lenovo\Desktop\CG\TrabalhoCG_Prop3\TrabalhoCG_Prop3\bin\Debug\TrabalhoCG_Prop3.exe.config
+C:\Users\lenovo\Desktop\CG\TrabalhoCG_Prop3\TrabalhoCG_Prop3\bin\Debug\TrabalhoCG_Prop3.exe
+C:\Users\lenovo\Desktop\CG\TrabalhoCG_Prop3\TrabalhoCG_Prop3\bin\Debug\TrabalhoCG_Prop3.pdb
+C:\Users\lenovo\Desktop\CG\TrabalhoCG_Prop3\TrabalhoCG_Prop3\obj\Debug\TrabalhoCG_Prop3.csproj.AssemblyReference.cache
+C:\Users\lenovo\Desktop\CG\TrabalhoCG_Prop3\TrabalhoCG_Prop3\obj\Debug\TrabalhoCG_Prop3.Form1.resources
+C:\Users\lenovo\Desktop\CG\TrabalhoCG_Prop3\TrabalhoCG_Prop3\obj\Debug\TrabalhoCG_Prop3.Properties.Resources.resources
+C:\Users\lenovo\Desktop\CG\TrabalhoCG_Prop3\TrabalhoCG_Prop3\obj\Debug\TrabalhoCG_Prop3.csproj.GenerateResource.cache
+C:\Users\lenovo\Desktop\CG\TrabalhoCG_Prop3\TrabalhoCG_Prop3\obj\Debug\TrabalhoCG_Prop3.csproj.CoreCompileInputs.cache
+C:\Users\lenovo\Desktop\CG\TrabalhoCG_Prop3\TrabalhoCG_Prop3\obj\Debug\TrabalhoCG_Prop3.exe
+C:\Users\lenovo\Desktop\CG\TrabalhoCG_Prop3\TrabalhoCG_Prop3\obj\Debug\TrabalhoCG_Prop3.pdb
